@@ -1,0 +1,45 @@
+<html>
+    <head>
+        <title>My zoo</title>
+        <style>
+            body{font-family: Arial, sans-serif; background-color: hsl(0, 58%, 62%); text-align:center;padding: 30px;}
+            h1{color: hsl(160, 70%, 56%);}
+            #zoo{border: 2px solid black; width:300px; margin:15px auto;padding:12px;border-radius: 10px;background-color: hsl(212, 69%, 46%);}
+            .zone{border:1px solid green;margin:6px 0;padding: 8px 30px;border-radius: 6px; text-align:left;}
+            button{background-color: blanchedalmond;color: cornflowerblue;padding: 10px 25px;border-radius: 20px;cursor: pointer;}
+        </style>
+    </head>
+    <body>
+        <h1>My zoo</h1>
+        <div id="zoo"><div Class="zone">zone 1:<span id="zone1"></span></div>
+        <div class="zone">zone 2:<span id="zone2"></span></div>
+        <div class="zone">zone 3:<span id="zone3"></span></div>
+        <div class="zone">Total animal:<span id="Total"></span></div>
+        </div>
+        <br>
+        <button onclick="openzoo()">Open Zoo</button>
+        <button onclick="closezoo()">close zoo</button>
+        <p id="zooStatus">
+            
+        </p>
+        <script>
+            function openzoo(){
+                document.getElementById("zone1").innerHTML = "lion";
+                document.getElementById("zone2").innerHTML = "elephant";
+                document.getElementById("zone3").innerHTML = "giraffe";
+                document.getElementById("Total").innerHTML = 3;
+                document.getElementById("zoo").style.backgroundColor="lightgreen";
+                document.getElementById("zooStatus").innerHTML=document.title+" is open now";
+            }
+            function closezoo(){
+                                document.getElementById("zone1").innerHTML = "";
+                document.getElementById("zone2").innerHTML = "";
+                document.getElementById("zone3").innerHTML = "";
+                document.getElementById("Total").innerHTML = "" ;
+                document.getElementById("zoo").style.backgroundColor = "grey";
+                document.getElementById("zooStatus").innerHTML = document.title + " is closed now";
+            }
+           
+        </script>
+    </body>
+</html>
